@@ -10,7 +10,6 @@
     "ja-hiragana-keishikimeishi": true,
     "ja-no-abusage": true,
     "ja-no-mixed-period": true,
-    "ja-no-orthographic-variants": true,
     "ja-no-redundant-expression": true,
     "ja-no-weak-phrase": true,
     "ja-simple-user-dictionary": true,
